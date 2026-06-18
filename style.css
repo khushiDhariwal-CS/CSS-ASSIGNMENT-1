@@ -1,0 +1,65 @@
+body{
+    background-color:#e8e8e8;
+    font-family: "Times New Roman", serif;
+    margin:15px;
+}
+
+/* Main Heading */
+h1{
+    color:red;
+    font-size:55px;
+}
+
+/* What is CSS */
+h2{
+    color:limegreen;
+    font-style:italic;
+    font-size:40px;
+}
+
+/* Second Heading */
+.heading2{
+    color:red;
+    font-size:50px;
+    margin-top:50px;
+}
+
+ol{
+    font-size:20px;
+    line-height:1.8;
+}
+
+.spacing{
+    color:brown;
+    font-size:20px;
+    letter-spacing:8px;
+    line-height:1.5;
+}
+
+mark{
+    background:yellow;
+}
+
+.para1{
+    color:brown;
+    font-size:18px;
+}
+
+.small{
+    color:brown;
+    font-size:10px;
+}
+
+.italic{
+    color:brown;
+    font-style:italic;
+    font-size:20px;
+}
+
+.btn{
+    background:yellow;
+    color:red;
+    text-decoration:none;
+    font-size:20px;
+    padding:3px 5px;
+}
